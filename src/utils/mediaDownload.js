@@ -94,6 +94,7 @@ const attachmentDisposition = (filename) => {
 const withAttachmentHeader = (src, filename) => {
   try {
     const url = new URL(src, window.location.href)
+    if (url.origin === 'https://img.kshtruth.com') return url.href
     url.searchParams.set('response-content-disposition', attachmentDisposition(filename))
     return url.toString()
   } catch {
@@ -107,7 +108,10 @@ const withAttachmentHeader = (src, filename) => {
  * @returns {Promise<Blob>} Image blob returned by the server.
  */
 const fetchMediaBlob = async (src) => {
-  const response = await fetch(src, { mode: 'cors', credentials: 'omit' })
+  const url = new URL(src, window.location.href)
+  // Keep CORS downloads separate from cached, no-Origin image previews.
+  if (url.origin === 'https://img.kshtruth.com') url.searchParams.set('download', '1')
+  const response = await fetch(url.href, { mode: 'cors', credentials: 'omit' })
   if (!response.ok) throw new Error('download failed')
   return response.blob()
 }
