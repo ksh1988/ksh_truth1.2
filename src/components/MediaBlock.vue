@@ -5,6 +5,7 @@
  * @returns {void} Renders media UI for one content entity.
  */
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { itemTitle } from '../utils/contentHelpers'
 import { downloadMedia, mediaFileName, shouldUsePreviewSaveFallback } from '../utils/mediaDownload'
 import { visibleMediaSources } from '../utils/mediaSource'
 
@@ -180,7 +181,7 @@ const markFailed = (src) => { failed.value = new Set([...failed.value, src]) }
     <div v-if="shouldLoad" class="media-grid" :class="{ compact }">
       <div v-for="(src, index) in images" :key="src + '-' + index" class="media-item">
         <button v-if="!failed.has(src)" type="button" class="media-preview-button" @click="openPreview(index)">
-          <img :src="src" :alt="item.title || item.event || 'image'" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" @error="markFailed(src)">
+          <img :src="src" :alt="itemTitle(item, lang) || 'image'" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" @error="markFailed(src)">
         </button>
         <button
           v-if="!failed.has(src)"
@@ -192,7 +193,7 @@ const markFailed = (src) => { failed.value = new Set([...failed.value, src]) }
         >
           {{ downloadLabel }}
         </button>
-        <span v-else class="image-error">{{ emptyText }}<small>{{ src }}</small></span>
+        <span v-else class="image-error">{{ emptyText }}</span>
       </div>
     </div>
     <div v-else class="media-deferred" aria-live="off">
