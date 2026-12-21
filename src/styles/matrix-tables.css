@@ -63,6 +63,8 @@
 .matrix-agency-compare .evidence-matrix { table-layout: auto; }
 .matrix-agency-compare .matrix-canvas { width: 100%; min-width: 0; }
 .matrix-agency-compare .col-category { width: 1% !important; min-width: 88px !important; white-space: nowrap; }
+.matrix-agency-compare .col-pre-yg { width: 30%; min-width: 270px; }
+.matrix-agency-compare td.col-pre-yg:has(.segment-red) { text-align: left; }
 .matrix-agency-compare .col-yg, .matrix-agency-compare .col-gold { width: auto !important; min-width: 0 !important; }
 
 .matrix-case-essence .evidence-matrix { table-layout: auto; }

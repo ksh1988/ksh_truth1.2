@@ -10,7 +10,7 @@ import NavigationTreePanel from './NavigationTreePanel.vue'
 import SidebarTreeNode from './SidebarTreeNode.vue'
 
 const treeOpen = ref(false)
-const pressConferenceVideoUrl = 'https://video.ltwebstatic.com/video/2026/07/19/17844256013748481883.mp4'
+const pressConferenceVideoUrl = 'https://img.kshtruth.com/%E9%87%91%E7%A7%80%E8%B4%A4%E8%AE%B0%E8%80%85%E4%BC%9A/17844256013748481883.mp4'
 
 const props = defineProps({
   activeNavigationNodeId: { type: String, default: '' },
