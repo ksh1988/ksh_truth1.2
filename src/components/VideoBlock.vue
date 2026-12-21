@@ -95,7 +95,6 @@ const downloadVideo = async (event, video, index) => {
         preload="metadata"
         controlslist="nodownload"
       ></video>
-      <a :href="video.src" target="_blank" rel="noopener noreferrer">{{ video.src }}</a>
     </figure>
   </div>
 </template>
