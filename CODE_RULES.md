@@ -105,6 +105,8 @@ scripts/check-text-integrity.js
 
 ## 修改后检查
 
+每次更新都要对照实际改动检查 [网站维护交接.md](网站维护交接.md)，包括只改文案或媒体的任务。按 [AGENTS.md](AGENTS.md) 同步受影响的说明，并在交付时报告检查结果。
+
 每次代码修改后至少检查:
 - `App.vue` 是否仍然只承担页面框架职责
 - 是否有逻辑应该移动到 `utils`,`composables`,`components` 或 `config`
