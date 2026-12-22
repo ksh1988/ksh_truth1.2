@@ -193,7 +193,7 @@ const markFailed = (src) => { failed.value = new Set([...failed.value, src]) }
         >
           {{ downloadLabel }}
         </button>
-        <span v-else class="image-error">{{ emptyText }}</span>
+        <a v-else class="image-error" :href="src" target="_blank" rel="noopener noreferrer">{{ emptyText }}</a>
       </div>
     </div>
     <div v-else class="media-deferred" aria-live="off">

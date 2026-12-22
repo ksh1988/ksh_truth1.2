@@ -478,7 +478,8 @@ body.media-preview-open { overflow: hidden; }
 }
 .media-observer { min-height: 92px; }
 .media-deferred { min-height: 92px; display: grid; place-items: center; margin-top: 24px; color: #6d7c88; background: #eef3f7; border: 1px solid rgba(47,67,84,.1); border-radius: 4px; font-size: 12px; }
-.image-error { min-height: 140px; display: grid; place-content: center; gap: 8px; padding: 20px; color: #7a4b42; background: #f6f8fa; font-size: 13px; text-align: center; }
+.image-error { min-height: 140px; display: grid; place-content: center; padding: 20px; color: #245f91; background: #f6f8fa; font-size: 13px; text-align: center; text-decoration: underline; text-underline-offset: 3px; }
+.image-error:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
 .source-links { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; margin-top: 20px; }
 .source-links > span { color: #71879d; font-size: 10px; font-weight: 650; letter-spacing: 1.2px; text-transform: uppercase; }
 .source-links a, .source-links .source-internal-link { color: var(--blue-soft); font-size: 12px; text-decoration-line: underline; text-decoration-color: rgba(139,181,223,.48); text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-skip-ink: auto; white-space: normal; overflow-wrap: anywhere; }
