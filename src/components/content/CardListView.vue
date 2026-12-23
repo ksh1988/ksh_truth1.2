@@ -1,6 +1,6 @@
 <script setup>
 /**
- * Vue component that renders a focused part of the site UI.
+ * Renders optional intro media and numbered content cards for a list page.
  * @param {object} props - Component props declared below when this is a Vue component.
  * @returns {void} Renders UI or exports module helpers.
  */
@@ -24,6 +24,10 @@ defineEmits(['navigate-internal'])
 
 <template>
   <div class="card-list">
+    <div v-if="content.intro_media">
+      <MediaBlock :item="content.intro_media" :lang="lang" :empty-text="emptyText" />
+      <LinkBlock :links="content.intro_media.link" :label="sourceLabel" :lang="lang" @navigate-internal="$emit('navigate-internal', $event)" />
+    </div>
     <article
       v-for="(item, index) in entriesFor(content, lang)"
       :key="item.id || index"

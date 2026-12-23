@@ -5529,28 +5529,78 @@
             "en": "Criminal history of Kim Se-ui, representative of Kim Sae-ron's bereaved family"
           },
           "layout": "list",
+          "intro": {
+            "zh": "金赛纶遗属代理人金世义的父亲曾任韩国国会议员、MBC电视台台长。2018年，MBC正常化委员会公布调查结果，指出金世义在担任记者期间的多篇新闻报道中篡改了采访内容。\n此后，金世义长期通过YouTube频道“横竖研究所”评论公众人物，被指散布谣言、操纵网络舆论，煽动对名人的网暴和诽谤。\n金世义曾因诽谤受到刑事处罚。2020年，韩国大法院维持了对他处以700万韩元罚金的判决。",
+            "en": "The father of Kim Se-ui, the representative of Kim Sae-ron's bereaved family, served as a member of South Korea's National Assembly and as president of MBC. In 2018, an internal MBC committee reported that Kim had manipulated interviews in several news reports during his time as a reporter.\nKim went on to comment on public figures for years on the YouTube channel Garo Sero Institute. He has been accused of spreading rumors and manipulating public opinion online to incite harassment and defamation of celebrities.\nKim has a criminal conviction for defamation. In 2020, South Korea's Supreme Court upheld a fine of KRW 7 million against him.",
+            "ko": "김새론 유족 측 대리인 김세의의 부친은 국회의원과 MBC 사장을 역임했다. 2018년 MBC 정상화위원회는 김세의가 기자로 재직할 당시 보도한 여러 뉴스 리포트에서 인터뷰 조작이 확인됐다고 밝혔다.\n이후 김세의는 유튜브 채널 ‘가로세로연구소’에서 수년간 유명인에 관한 방송을 해 왔다. 그 과정에서 허위사실을 유포하고 온라인 여론을 조작해 유명인에 대한 집단 괴롭힘과 비방을 부추겼다는 비판을 받았다.\n김세의는 명예훼손으로 형사처벌을 받은 전력이 있다. 2020년 대법원은 김세의에게 벌금 700만 원을 선고한 원심을 확정했다."
+          },
+          "intro_media": {
+            "title": {
+              "zh": "家庭背景",
+              "en": "Family Background",
+              "ko": "가정 배경"
+            },
+            "imgs": {
+              "zh": [
+                "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/01%20%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF/%E5%9B%BE%E7%89%87/%E4%B8%AD%E6%96%87/1781936497f4a2d4cb59bb3dd8362db05db2525bf9.jpg"
+              ],
+              "ko": [
+                "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/01%20%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF/%E5%9B%BE%E7%89%87/%E9%9F%A9%E6%96%87/178193649696e73e3b29b38f31899ef6eb870f4125.jpg"
+              ],
+              "en": [
+                "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/01%20%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF/%E5%9B%BE%E7%89%87/%E8%8B%B1%E6%96%87/1781936497bea85f6666dafa5470113153990d4b2c.jpg"
+              ],
+              "shared": []
+            },
+            "link": [
+              {
+                "title": {
+                  "zh": "父亲任职经历",
+                  "en": "His father’s career",
+                  "ko": "부친의 경력"
+                },
+                "url": "https://ko.wikipedia.org/wiki/김영수_%281935년%29?"
+              },
+              {
+                "title": {
+                  "zh": "MBC公布采访造假调查结果",
+                  "en": "MBC findings on manipulated interviews",
+                  "ko": "MBC 인터뷰 조작 조사 결과"
+                },
+                "url": "https://isplus.com/article/view/isp201810010355"
+              },
+              {
+                "title": {
+                  "zh": "韩国大法院确认诽谤案罚金判决",
+                  "en": "Supreme Court ruling on defamation",
+                  "ko": "대법원 명예훼손 벌금형 확정"
+                },
+                "url": "https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=2&searchOption=&searchWord=&seqnum=3964"
+              }
+            ]
+          },
           "entries": [
             {
-              "id": "row2-2",
+              "id": "row2-17",
               "title": {
-                "zh": "家庭背景",
-                "en": "Family Background",
-                "ko": "가정 배경"
+                "zh": "做MBC记者时造假被开除",
+                "en": "Dismissed from MBC for Fabricating News Reports",
+                "ko": "MBC 기자 재직 당시 허위보도로 해고"
               },
               "description": {
-                "zh": "父亲是国会议员，前MBC电视台台长。",
-                "en": "His father was a member of the National Assembly and a former president of MBC.",
-                "ko": "부친은 국회의원이자 전 MBC 사장이다."
+                "zh": "在MBC做记者期间捏造假新闻，被MBC电视台开除。",
+                "en": "While working as a reporter at MBC, Kim Se-ui was dismissed for fabricating news reports.",
+                "ko": "김세의는 MBC 기자로 근무하던 시절 허위 보도를 작성한 사실로 해고됐다."
               },
               "imgs": {
                 "zh": [
-                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/01%20%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF/%E5%9B%BE%E7%89%87/%E4%B8%AD%E6%96%87/1781936497f4a2d4cb59bb3dd8362db05db2525bf9.jpg"
+                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/17%20%E5%81%9AMBC%E8%AE%B0%E8%80%85%E6%97%B6%E9%80%A0%E5%81%87%E8%A2%AB%E5%BC%80%E9%99%A4/%E5%9B%BE%E7%89%87/%E4%B8%AD%E6%96%87/178193639086376f3850a59d6dd491b9b58b2bca00.jpg"
                 ],
                 "ko": [
-                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/01%20%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF/%E5%9B%BE%E7%89%87/%E9%9F%A9%E6%96%87/178193649696e73e3b29b38f31899ef6eb870f4125.jpg"
+                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/17%20%E5%81%9AMBC%E8%AE%B0%E8%80%85%E6%97%B6%E9%80%A0%E5%81%87%E8%A2%AB%E5%BC%80%E9%99%A4/%E5%9B%BE%E7%89%87/%E9%9F%A9%E6%96%87/1781936389901bae03371b1bcb01805da6fd6783f3.jpg"
                 ],
                 "en": [
-                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/01%20%E5%AE%B6%E5%BA%AD%E8%83%8C%E6%99%AF/%E5%9B%BE%E7%89%87/%E8%8B%B1%E6%96%87/1781936497bea85f6666dafa5470113153990d4b2c.jpg"
+                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/17%20%E5%81%9AMBC%E8%AE%B0%E8%80%85%E6%97%B6%E9%80%A0%E5%81%87%E8%A2%AB%E5%BC%80%E9%99%A4/%E5%9B%BE%E7%89%87/%E8%8B%B1%E6%96%87/1781936389cc9d162f3b239271a2b0ab0ac5189af7.jpg"
                 ],
                 "shared": []
               },
@@ -5561,7 +5611,7 @@
                     "en": "Source link",
                     "ko": "출처 링크"
                   },
-                  "url": "https://ko.wikipedia.org/wiki/김영수_%281935년%29?"
+                  "url": "https://www.ziksir.com/news/articleView.html?idxno=7130"
                 }
               ],
               "videos": [],
@@ -6129,43 +6179,6 @@
                     "ko": "가로세로연구소가 이선균 녹취를 공개한 영상, 다음 날 이선균은 극단적 선택으로 사망"
                   },
                   "url": "https://youtu.be/7Fqjc7ljwzw?si=Ja_GfFzpNmX-vo8q"
-                }
-              ],
-              "videos": [],
-              "zh_only": false
-            },
-            {
-              "id": "row2-17",
-              "title": {
-                "zh": "做MBC记者时造假被开除",
-                "en": "Dismissed from MBC for Fabricating News Reports",
-                "ko": "MBC 기자 재직 당시 허위보도로 해고"
-              },
-              "description": {
-                "zh": "在MBC做记者期间捏造假新闻，被MBC电视台开除。",
-                "en": "While working as a reporter at MBC, Kim Se-ui was dismissed for fabricating news reports.",
-                "ko": "김세의는 MBC 기자로 근무하던 시절 허위 보도를 작성한 사실로 해고됐다."
-              },
-              "imgs": {
-                "zh": [
-                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/17%20%E5%81%9AMBC%E8%AE%B0%E8%80%85%E6%97%B6%E9%80%A0%E5%81%87%E8%A2%AB%E5%BC%80%E9%99%A4/%E5%9B%BE%E7%89%87/%E4%B8%AD%E6%96%87/178193639086376f3850a59d6dd491b9b58b2bca00.jpg"
-                ],
-                "ko": [
-                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/17%20%E5%81%9AMBC%E8%AE%B0%E8%80%85%E6%97%B6%E9%80%A0%E5%81%87%E8%A2%AB%E5%BC%80%E9%99%A4/%E5%9B%BE%E7%89%87/%E9%9F%A9%E6%96%87/1781936389901bae03371b1bcb01805da6fd6783f3.jpg"
-                ],
-                "en": [
-                  "https://img.kshtruth.com/%E7%9B%B8%E5%85%B3%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D/%E9%87%91%E8%B5%9B%E7%BA%B6%E9%81%97%E5%B1%9E%E4%BB%A3%E7%90%86%E4%BA%BA%E7%8A%AF%E7%BD%AA%E5%8F%B2/17%20%E5%81%9AMBC%E8%AE%B0%E8%80%85%E6%97%B6%E9%80%A0%E5%81%87%E8%A2%AB%E5%BC%80%E9%99%A4/%E5%9B%BE%E7%89%87/%E8%8B%B1%E6%96%87/1781936389cc9d162f3b239271a2b0ab0ac5189af7.jpg"
-                ],
-                "shared": []
-              },
-              "link": [
-                {
-                  "title": {
-                    "zh": "来源链接",
-                    "en": "Source link",
-                    "ko": "출처 링크"
-                  },
-                  "url": "https://www.ziksir.com/news/articleView.html?idxno=7130"
                 }
               ],
               "videos": [],
