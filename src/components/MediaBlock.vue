@@ -155,7 +155,7 @@ onMounted(() => {
   }
   observer = new IntersectionObserver((entries) => {
     if (entries.some((entry) => entry.isIntersecting)) loadNow()
-  }, { rootMargin: '120px 0px' })
+  }, { rootMargin: '600px 0px' })
   if (container.value) observer.observe(container.value)
 })
 
@@ -181,7 +181,7 @@ const markFailed = (src) => { failed.value = new Set([...failed.value, src]) }
     <div v-if="shouldLoad" class="media-grid" :class="{ compact }">
       <div v-for="(src, index) in images" :key="src + '-' + index" class="media-item">
         <button v-if="!failed.has(src)" type="button" class="media-preview-button" @click="openPreview(index)">
-          <img :src="src" :alt="itemTitle(item, lang) || 'image'" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" @error="markFailed(src)">
+          <img :src="src" :alt="itemTitle(item, lang) || 'image'" referrerpolicy="no-referrer" @error="markFailed(src)">
         </button>
         <button
           v-if="!failed.has(src)"
