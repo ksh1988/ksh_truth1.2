@@ -77,3 +77,17 @@ export const resolveMediaSrc = (rawSrc) => {
  * @returns {Array<string>} Browser-loadable sources that should be visible.
  */
 export const visibleMediaSources = (rawSources = []) => rawSources.map(resolveMediaSrc).filter(Boolean)
+
+/**
+ * Maps an original CDN image to its mirrored WebP, preserving encoded paths.
+ * @param {string} src - Resolved original media URL.
+ * @returns {string} Thumbnail URL or the unchanged source for other media.
+ */
+export const thumbnailSrc = (src) => {
+  const prefix = 'https://img.kshtruth.com/'
+  if (!src.startsWith(prefix) || src.startsWith(prefix + 'thumbnails/')) return src
+  const url = new URL(src)
+  if (!/\.(jpe?g|png)$/i.test(url.pathname)) return src
+  url.pathname = '/thumbnails' + url.pathname + '.webp'
+  return url.href
+}

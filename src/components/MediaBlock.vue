@@ -7,7 +7,7 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { itemTitle } from '../utils/contentHelpers'
 import { downloadMedia, mediaFileName, shouldUsePreviewSaveFallback } from '../utils/mediaDownload'
-import { visibleMediaSources } from '../utils/mediaSource'
+import { thumbnailSrc, visibleMediaSources } from '../utils/mediaSource'
 
 const props = defineProps({
   item: { type: Object, required: true },
@@ -17,6 +17,8 @@ const props = defineProps({
 })
 
 const failed = ref(new Set())
+const missingThumbnails = ref(new Set())
+const previewReady = ref(false)
 const container = ref(null)
 const shouldLoad = ref(false)
 const previewIndex = ref(-1)
@@ -165,15 +167,29 @@ onBeforeUnmount(() => {
   document.body.classList.remove('media-preview-open')
 })
 
-watch(() => props.lang, () => { failed.value = new Set() })
+watch(previewSrc, () => { previewReady.value = false })
+watch(() => props.lang, () => {
+  failed.value.clear()
+  missingThumbnails.value.clear()
+})
 watch(images, () => { if (previewIndex.value >= images.value.length) closePreview() })
 
 /**
- * Marks an image URL as failed so the fallback UI is shown.
- * @param {string} src - Failed image URL.
- * @returns {void} Adds the URL to the failed set.
+ * Selects the smaller list image unless its request already failed.
+ * @param {string} src - Original image URL.
+ * @returns {string} Source to display while browsing.
  */
-const markFailed = (src) => { failed.value = new Set([...failed.value, src]) }
+const listSrc = (src) => missingThumbnails.value.has(src) ? src : thumbnailSrc(src)
+
+/**
+ * Retries a missing thumbnail once before displaying the original URL link.
+ * @param {string} src - Original image URL.
+ * @returns {void} Switches to the original or records a final error.
+ */
+const markFailed = (src) => {
+  if (listSrc(src) !== src) missingThumbnails.value.add(src)
+  else failed.value.add(src)
+}
 </script>
 
 <template>
@@ -181,7 +197,7 @@ const markFailed = (src) => { failed.value = new Set([...failed.value, src]) }
     <div v-if="shouldLoad" class="media-grid" :class="{ compact }">
       <div v-for="(src, index) in images" :key="src + '-' + index" class="media-item">
         <button v-if="!failed.has(src)" type="button" class="media-preview-button" @click="openPreview(index)">
-          <img :src="src" :alt="itemTitle(item, lang) || 'image'" referrerpolicy="no-referrer" @error="markFailed(src)">
+          <img :src="listSrc(src)" :alt="itemTitle(item, lang) || 'image'" referrerpolicy="no-referrer" @error="markFailed(src)">
         </button>
         <button
           v-if="!failed.has(src)"
@@ -220,8 +236,9 @@ const markFailed = (src) => { failed.value = new Set([...failed.value, src]) }
         @touchend.passive="handleTouchEnd"
       >
         <div v-if="saveHintVisible" class="media-save-hint">{{ saveHintLabel }}</div>
-        <figure class="media-preview-frame" :class="{ zoomed: previewZoomed }">
-          <img :src="previewSrc" alt="" class="media-preview-image" :class="{ zoomed: previewZoomed }" referrerpolicy="no-referrer" @click.stop="togglePreviewZoom">
+        <figure :key="previewSrc" class="media-preview-frame" :class="{ zoomed: previewZoomed }">
+          <img v-if="!previewReady && listSrc(previewSrc) !== previewSrc" :src="listSrc(previewSrc)" alt="" class="media-preview-image" :class="{ zoomed: previewZoomed }" referrerpolicy="no-referrer" @click.stop="togglePreviewZoom">
+          <img v-show="previewReady || listSrc(previewSrc) === previewSrc" :src="previewSrc" alt="" class="media-preview-image" :class="{ zoomed: previewZoomed }" referrerpolicy="no-referrer" @load="previewReady = true" @click.stop="togglePreviewZoom">
         </figure>
       </div>
     </Teleport>
