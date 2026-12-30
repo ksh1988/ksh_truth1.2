@@ -3351,11 +3351,6 @@
                 "en": "Kim Sae-ron's Deleted Posts Timeline",
                 "ko": "김새론 게시물 삭제(빛삭) 기록"
               },
-              "description": {
-                "zh": "金赛纶爆照秒删记录。",
-                "en": "Kim Sae-ron's Deleted Posts Timeline",
-                "ko": "김새론 게시물 삭제 기록"
-              },
               "imgs": {
                 "zh": [],
                 "ko": [],
@@ -3535,9 +3530,21 @@
                 "ko": "\"오빠는 내 마지막 사랑이었다\""
               },
               "description": {
-                "zh": "金赛纶爆照秒删。之后，她写信给金秀贤，谎称因为联系不上才爆照。因此写信时间在2024年3月之后。\n但是记者曝光她在当时有男友，且2024年2月还在叫经纪人买避孕药，金赛纶2022年醉驾时的男友也被韩媒曝光。\n因此信中\"金秀贤是最后的爱情\"是金赛纶欺骗金秀贤。",
-                "en": "After posting and deleting the photo, Kim Sae-ron wrote a letter to Kim Soo-hyun falsely claiming that she had uploaded the photo only because she could not contact him. Therefore, the letter must have been written after March 2024.\n\nHowever, a journalist later revealed that she had a boyfriend at the time. In addition, in February 2024, she asked her manager to buy emergency contraception, and Korean media had also exposed the boyfriend she had at the time of her 2022 DUI.\n\nTherefore, the claim in the letter that \"Kim Soo-hyun was my last love\" was Kim Sae-ron deceiving Kim Soo-hyun.",
-                "ko": "김새론은 사진을 올렸다가 삭제한 뒤 김수현에게 편지를 보내 연락이 되지 않아 사진을 올렸다고 거짓말했다. 따라서 해당 편지는 2024년 3월 이후 작성된 것이다.\n\n그러나 기자는 당시 김새론에게 남자친구가 있었다고 폭로했고, 2024년 2월에는 김새론이 매니저에게 응급피임약을 사 달라고 부탁한 사실도 공개됐다. 또한 김새론이 2022년 음주운전 당시 교제하던 남자친구도 한국 언론을 통해 보도된 바 있다.\n\n따라서 편지 속 \"김수현은 내 마지막 사랑이었다\"는 말은 김새론이 김수현을 속인 것이었다."
+                "zh": "金赛纶写信谎称因为联系不上才爆照，因此写信时间在2024年3月24日爆照秒删之后。\n但是姜京允记者曝光她在当时有男友，且2024年2月还在叫经纪人买避孕药，甚至金赛纶2022年醉驾时的男友也被韩媒曝光。\n因此信中\"金秀贤是最后的爱情\"是金赛纶欺骗金秀贤。",
+                "en": "In her letter, Kim Sae-ron falsely claimed that she had posted the photo only because she couldn't reach Kim Soo-hyun. The letter must therefore have been written after she posted and immediately deleted the photo on March 24, 2024.\nHowever, reporter Kang Kyung-yoon revealed that Kim Sae-ron had a boyfriend at the time and that in February 2024 she had asked her manager to buy her birth control pills. Korean media even revealed the identity of the man she was dating at the time of her 2022 DUI.\nSo when Kim Sae-ron wrote that Kim Soo-hyun was her \"last love,\" she was lying to him.",
+                "ko": "김새론은 편지에서 김수현과 연락이 닿지 않아서 사진을 올렸을 뿐이라고 거짓말했다. 따라서 이 편지는 김새론이 2024년 3월 24일 사진을 올렸다가 곧바로 삭제한 뒤에 쓴 것이다.\n그러나 강경윤 기자는 당시 김새론에게 남자친구가 있었고, 2024년 2월에는 매니저에게 피임약을 사 달라고 부탁하기도 했다고 폭로했다. 심지어 2022년 음주운전 당시 김새론이 사귀던 남자친구가 누구인지도 한국 언론을 통해 알려졌다.\n따라서 김새론은 편지에서 \"김수현이 내 마지막 사랑이었다\"고 말해 김수현을 속인 것이다."
+              },
+              "media_link": {
+                "title": {
+                  "zh": "2022年金赛纶与歌手男友分手后通宵酗酒于清晨醉驾，当时她已与金秀贤分手两年，金秀贤根本不是金赛纶最后的爱情",
+                  "en": "In 2022, after breaking up with her boyfriend, a singer, Kim Sae-ron drank heavily all night and drove drunk early the next morning. By then, she and Kim Soo-hyun had been apart for two years. Kim Soo-hyun was by no means her last love.",
+                  "ko": "2022년 김새론은 가수인 남자친구와 헤어진 뒤 밤새 과음하고 이른 아침에 음주운전을 했다. 당시 김수현과 헤어진 지 이미 2년이 지난 시점이었다. 김수현은 결코 김새론의 마지막 사랑이 아니었다."
+                },
+                "internal_link": {
+                  "tab_id": "facts",
+                  "sub_tab_id": "dui",
+                  "entry_id": "row10-9"
+                }
               },
               "imgs": {
                 "zh": [
