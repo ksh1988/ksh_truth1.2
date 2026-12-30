@@ -61,7 +61,16 @@ defineEmits(['navigate-internal'])
           </div>
         </div>
 
-        <MediaBlock :item="item" :lang="lang" :empty-text="emptyText" />
+        <MediaBlock :item="item" :lang="lang" :empty-text="emptyText">
+          <button
+            v-if="item.media_link"
+            type="button"
+            class="internal-card-link media-related-link"
+            @click="$emit('navigate-internal', item.media_link.internal_link)"
+          >
+            {{ localizeValue(item.media_link.title, lang) }}<b aria-hidden="true">&rarr;</b>
+          </button>
+        </MediaBlock>
         <LinkBlock :links="item.link" :label="sourceLabel" :lang="lang" />
         <FanClarificationBlock :fan="item.fan_clarification" :lang="lang" :empty-text="emptyText" />
         <VideoBlock :item="item" :lang="lang" />

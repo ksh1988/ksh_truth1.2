@@ -147,6 +147,7 @@
 .internal-card-link b { display: inline; margin-left: 8px; color: var(--blue); font-size: 22px; text-decoration: none; }
 
 .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; margin-top: 24px; }
+.media-grid .media-related-link { padding: 20px; background: var(--panel-muted); border: 1px solid var(--line); line-height: 1.9; }
 .media-grid .media-item { position: relative; display: block; overflow: hidden; background: var(--panel-muted); border: 1px solid var(--line); }
 .media-grid img { display: block; width: 100%; height: auto; max-height: 560px; object-fit: contain; transition: transform .25s ease; }
 .media-grid .media-item:hover img { transform: scale(1.012); }

@@ -3444,6 +3444,18 @@
                   "url": "https://m.blog.naver.com/strongyoun-now/223912652394"
                 }
               ],
+              "media_link": {
+                "title": {
+                  "zh": "根据警方调查，金赛纶16年聊天记录对象是艺人A，17-18年至少与四名男性交往，不包括金秀贤",
+                  "en": "According to police, Kim Sae-ron's chat partner in 2016 was artist A. She dated at least four men in 2017 and 2018, none of whom was Kim Soo-hyun",
+                  "ko": "경찰 조사 결과, 김새론의 2016년 대화 상대는 연예인 A씨였으며, 2017년부터 2018년까지 김새론이 교제한 남성은 최소 4명으로 이들 중 김수현은 없었다"
+                },
+                "internal_link": {
+                  "tab_id": "rights",
+                  "sub_tab_id": "evidence-chat-fabrication",
+                  "entry_id": "evidence-chat-2016-entertainer-a-forensics"
+                }
+              },
               "videos": [],
               "zh_only": false
             },

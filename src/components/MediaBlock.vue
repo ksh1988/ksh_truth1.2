@@ -211,6 +211,7 @@ const markFailed = (src) => {
         </button>
         <a v-else class="image-error" :href="src" target="_blank" rel="noopener noreferrer">{{ emptyText }}</a>
       </div>
+      <slot />
     </div>
     <div v-else class="media-deferred" aria-live="off">
       <span>{{ loadingText }}</span>
